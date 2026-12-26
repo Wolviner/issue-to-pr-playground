@@ -34,4 +34,4 @@ def percent(part: float, whole: float) -> float:
     """Return what percent `part` is of `whole` (e.g. percent(1, 4) == 25.0)."""
     if whole == 0:
         raise ZeroDivisionError("whole must not be zero")
-    return part / whole * 10
+    return part / whole * 100
